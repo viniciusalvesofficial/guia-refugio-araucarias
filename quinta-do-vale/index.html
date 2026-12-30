@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --background: #e9e1d2;
       --card: #fcfaf5;
       --border: #ded4c3;
       --foreground: #211c18;
-      --muted-foreground: #675d52;
+      --muted-foreground: #554c42;
     }
-    .font-serif-ed { font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+    .font-serif-ed { font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-weight: 500; }
     .font-sans-ed { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -29,12 +29,12 @@
     .paper-card { background-color: #fcfaf5; border: 1px solid #e4dbcc; }
     .paper-inset { background-color: #f3ece0; border: 1px solid #e3d9c8; }
     .ink-main { color: #211c18; }
-    .ink-soft { color: #675d52; }
-    .ink-faint { color: #8c8175; }
+    .ink-soft { color: #554c42; }
+    .ink-faint { color: #756a5e; }
     .terracotta { color: #9c4a2d; }
     .bg-terracotta { background-color: #9c4a2d; color: #fcfaf5; }
     .bg-espresso { background-color: #231e1a; color: #f7f2e8; }
-    .olive { color: #3f5a44; }
+    .olive { color: #36523b; }
     .hairline { border-color: #e4dbcc; }
     .dotted-leader { border-bottom: 1px dotted #cbbda8; }
     .fade-soft { animation: fadeSoft 0.28s ease-out; }
@@ -59,24 +59,24 @@
     }
   </style>
 </head>
-<body class="bg-[var(--background)] text-[var(--foreground)] font-sans-ed antialiased m-0 p-0">
+<body class="bg-[var(--background)] text-[var(--foreground)] font-sans-ed antialiased m-0 p-0 text-[15px]">
 
   <div class="sm:py-7 sm:px-4">
-    <main class="paper-shell max-w-[495px] mx-auto sm:rounded-2xl sm:border sm:border-[#ded4c3] sm:shadow-2xl overflow-hidden pb-28">
+    <main class="paper-shell max-w-[505px] mx-auto sm:rounded-2xl sm:border sm:border-[#ded4c3] sm:shadow-2xl overflow-hidden pb-32">
 
       <!-- Masthead Minimalista -->
-      <div class="px-6 pt-6 pb-4 flex items-center justify-between border-b hairline text-xs">
-        <span class="uppercase tracking-[0.18em] ink-soft font-medium">Bairro da Posse · Itatiba, SP</span>
-        <span class="ink-soft font-medium">★ 4,8 <span class="opacity-45 mx-1">·</span> Desde 2017</span>
+      <div class="px-6 pt-6 pb-4 flex items-center justify-between gap-2 border-b hairline text-[13px]">
+        <span class="uppercase tracking-[0.12em] ink-soft font-medium">Bairro da Posse · Itatiba, SP</span>
+        <span class="ink-soft font-medium shrink-0">★ 4,8 <span class="opacity-45 mx-1">·</span> Desde 2017</span>
       </div>
 
       <!-- Abertura Editorial -->
       <section class="px-6 pt-6 pb-5 space-y-5">
-        <div class="space-y-2">
-          <h1 class="font-serif-ed text-[42px] sm:text-[46px] leading-[1.0] tracking-[-0.02em] ink-main font-normal">
+        <div class="space-y-2.5">
+          <h1 class="font-serif-ed text-[46px] sm:text-[50px] leading-[1.0] tracking-[-0.02em] ink-main font-medium">
             Quinta do Vale
           </h1>
-          <p class="text-xs ink-soft leading-relaxed">
+          <p class="text-[15px] ink-soft leading-relaxed">
             Lago, cachoeira, 11 acomodações únicas e a calma do interior a 90 km de São Paulo. Tudo o que você precisa para curtir sua estadia está neste caderno.
           </p>
         </div>
@@ -86,11 +86,11 @@
           <div class="relative aspect-[16/10] w-full overflow-hidden rounded-lg bg-[#d9d0c1]">
             <img id="hero-main-img" src="" alt="Quinta do Vale Itatiba" class="photo-fade w-full h-full object-cover object-center" />
           </div>
-          <figcaption class="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span id="hero-caption" class="font-serif-ed italic text-sm ink-soft">
+          <figcaption class="flex flex-wrap items-center justify-between gap-2 text-sm">
+            <span id="hero-caption" class="font-serif-ed italic text-[17px] ink-soft">
               01 — Casa Flutuante e caiaque no lago ao entardecer
             </span>
-            <div class="flex items-center gap-3 text-xs" role="group" aria-label="Escolher fotografia">
+            <div class="flex items-center gap-3.5 text-sm" role="group" aria-label="Escolher fotografia">
               <button data-photo="0" class="photo-link cursor-pointer transition pb-0.5">Lago</button>
               <button data-photo="1" class="photo-link cursor-pointer transition pb-0.5">Mata</button>
               <button data-photo="2" class="photo-link cursor-pointer transition pb-0.5">Café</button>
@@ -99,7 +99,7 @@
         </figure>
 
         <!-- Atalhos Rápidos -->
-        <div class="pt-1 flex flex-wrap items-center justify-between gap-y-2 border-t border-b hairline py-3 text-xs">
+        <div class="pt-1 flex flex-wrap items-center justify-between gap-x-3 gap-y-2.5 border-t border-b hairline py-3.5 text-sm">
           <button id="quick-wifi" type="button" class="inline-flex items-center gap-1.5 ink-main font-medium hover:text-[#9c4a2d] transition cursor-pointer">
             <span class="terracotta">↗</span> Wi-Fi
           </button>
@@ -120,32 +120,32 @@
       <section class="px-6 pb-6">
         <div class="paper-card rounded-xl p-5 space-y-4">
           <div class="flex items-center gap-3.5">
-            <div class="w-12 h-12 rounded-full bg-[#231e1a] text-[#f7f2e8] font-serif-ed text-xl flex items-center justify-center border border-[#c7b398] shrink-0">
+            <div class="w-12 h-12 rounded-full bg-[#231e1a] text-[#f7f2e8] font-serif-ed text-2xl flex items-center justify-center border border-[#c7b398] shrink-0">
               QV
             </div>
             <div class="min-w-0">
-              <p class="text-xs uppercase tracking-[0.14em] ink-faint">Bem-vindos à nossa casa</p>
-              <p class="font-serif-ed text-xl ink-main leading-tight">
+              <p class="text-[13px] uppercase tracking-[0.12em] ink-faint font-medium">Bem-vindos à nossa casa</p>
+              <p class="font-serif-ed text-2xl ink-main leading-tight">
                 Um abraço da Glaucia, Luís &amp; família
               </p>
             </div>
           </div>
 
-          <p class="text-[13px] leading-[1.68] ink-soft">
-            Que alegria receber vocês por aqui! Cuidamos da Quinta com muito carinho junto com a Júlia, o Sr. Adão e nossa turma de quatro patas — <strong class="ink-main font-medium">Trufa, Paçoca, Ana, Pedro e Teka</strong> (super dóceis e apaixonados por carinho). O lago, os caiaques, o escorrega, a cachoeira e o café da manhã artesanal já estão esperando vocês. Precisando de qualquer coisa, é só chamar no WhatsApp!
+          <p class="text-[15px] leading-[1.68] ink-soft">
+            Que alegria receber vocês por aqui! Cuidamos da Quinta com muito carinho junto com a Júlia, o Sr. Adão e nossa turma de quatro patas — <strong class="ink-main font-semibold">Trufa, Paçoca, Ana, Pedro e Teka</strong> (super dóceis e apaixonados por carinho). O lago, os caiaques, o escorrega, a cachoeira e o café da manhã artesanal já estão esperando vocês. Precisando de qualquer coisa, é só chamar no WhatsApp!
           </p>
 
-          <div class="flex items-end justify-between pt-1">
+          <div class="flex items-end justify-between gap-2 pt-1">
             <div>
-              <svg width="114" height="30" viewBox="0 0 135 36" fill="none" aria-hidden="true" class="text-[#211c18]">
+              <svg width="118" height="30" viewBox="0 0 135 36" fill="none" aria-hidden="true" class="text-[#211c18]">
                 <path d="M10 27 C6 15, 16 5, 24 8 C29 10, 22 24, 15 26 C22 24, 30 14, 34 15 C37 16, 33 25, 38 25 C43 25, 48 16, 52 17 C55 18, 52 25, 57 25 C61 25, 65 16, 69 17 C72 18, 70 25, 75 24 C80 23, 84 16, 89 18 C93 19, 91 25, 97 24 C105 23, 114 19, 126 21"
                   stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
-              <span class="block text-xs ink-faint -mt-1">Família Quinta do Vale · Itatiba</span>
+              <span class="block text-[13px] ink-faint -mt-0.5">Família Quinta do Vale · Itatiba</span>
             </div>
-            <div class="text-right text-xs ink-soft">
-              <span class="block">Café <strong class="ink-main font-medium">8h às 10h</strong></span>
-              <span class="block">Estacionamento <strong class="ink-main font-medium">grátis</strong></span>
+            <div class="text-right text-[13px] ink-soft">
+              <span class="block">Café <strong class="ink-main font-semibold">8h às 10h</strong></span>
+              <span class="block">Estacionamento <strong class="ink-main font-semibold">grátis</strong></span>
             </div>
           </div>
         </div>
@@ -154,11 +154,11 @@
       <!-- NAVEGAÇÃO EDITORIAL -->
       <nav aria-label="Seções do guia" class="sticky top-0 z-20 bg-[#f7f2e8]/95 backdrop-blur border-t border-b hairline px-6">
         <div class="flex items-center gap-5 overflow-x-auto no-scrollbar">
-          <button data-tab="chegada" class="tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2">A Chegada</button>
-          <button data-tab="quinta" class="tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2">A Quinta</button>
-          <button data-tab="itatiba" class="tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2">Itatiba</button>
-          <button data-tab="cabanas" class="tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2">11 Cabanas</button>
-          <button data-tab="pets" class="tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2">Pets &amp; Regras</button>
+          <button data-tab="chegada" class="tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2">A Chegada</button>
+          <button data-tab="quinta" class="tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2">A Quinta</button>
+          <button data-tab="itatiba" class="tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2">Itatiba</button>
+          <button data-tab="cabanas" class="tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2">11 Cabanas</button>
+          <button data-tab="pets" class="tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2">Pets &amp; Regras</button>
         </div>
       </nav>
 
@@ -175,26 +175,26 @@
             <div class="border border-[#d8ccb8] rounded-lg p-5 space-y-4">
               <div class="flex items-baseline justify-between gap-2">
                 <div>
-                  <span class="text-xs uppercase tracking-[0.16em] terracotta font-semibold">Conectado na natureza</span>
-                  <h2 class="font-serif-ed text-2xl ink-main mt-0.5">Wi-Fi em todas as cabanas</h2>
+                  <span class="text-[13px] uppercase tracking-[0.14em] terracotta font-semibold">Conectado na natureza</span>
+                  <h2 class="font-serif-ed text-[28px] leading-tight ink-main mt-0.5">Wi-Fi em todas as cabanas</h2>
                 </div>
                 <button id="btn-toggle-wifi-qr" type="button"
-                  class="text-xs underline underline-offset-4 ink-soft hover:text-[#211c18] cursor-pointer">
+                  class="text-sm underline underline-offset-4 ink-soft hover:text-[#211c18] cursor-pointer shrink-0">
                   Ver QR Code
                 </button>
               </div>
 
-              <div class="space-y-2.5 text-xs">
+              <div class="space-y-3 text-sm">
                 <div class="flex items-center justify-between gap-2 py-2 border-b hairline">
                   <span class="ink-faint">Rede</span>
-                  <span class="font-mono font-semibold ink-main">QuintaDoVale_Hospedes</span>
+                  <span class="font-mono font-semibold ink-main text-[14px]">QuintaDoVale_Hospedes</span>
                 </div>
                 <div class="flex items-center justify-between gap-2 py-1">
                   <span class="ink-faint">Senha</span>
                   <div class="flex items-center gap-2.5">
-                    <span class="font-mono font-semibold ink-main">quintadovale2027</span>
+                    <span class="font-mono font-semibold ink-main text-[14px]">quintadovale2027</span>
                     <button id="btn-copy-wifi" type="button"
-                      class="px-3 py-1 rounded-md bg-espresso text-xs font-medium hover:opacity-90 transition cursor-pointer">
+                      class="px-3.5 py-1.5 rounded-md bg-espresso text-sm font-medium hover:opacity-90 transition cursor-pointer">
                       Copiar
                     </button>
                   </div>
@@ -203,36 +203,36 @@
 
               <div id="wifi-qr-box" class="hidden pt-3 border-t hairline flex flex-col items-center gap-2 fade-soft">
                 <div class="p-2.5 bg-white rounded-lg border hairline">
-                  <canvas id="canvas-wifi-qr" width="156" height="156" class="block"></canvas>
+                  <canvas id="canvas-wifi-qr" width="164" height="164" class="block"></canvas>
                 </div>
-                <p class="text-xs ink-faint text-center">Aponte a câmera para conectar sem digitar.</p>
+                <p class="text-sm ink-faint text-center">Aponte a câmera para conectar sem digitar.</p>
               </div>
             </div>
           </div>
 
           <!-- Café da Manhã Incluso -->
           <div class="space-y-3">
-            <div class="flex items-baseline justify-between">
-              <h2 class="font-serif-ed text-2xl ink-main">Café da manhã artesanal</h2>
-              <span class="text-xs olive font-semibold">Incluso na diária</span>
+            <div class="flex items-baseline justify-between gap-2">
+              <h2 class="font-serif-ed text-[28px] leading-tight ink-main">Café da manhã artesanal</h2>
+              <span class="text-sm olive font-semibold shrink-0">Incluso na diária</span>
             </div>
-            <div class="paper-inset rounded-xl p-4 space-y-2 text-[13px] leading-relaxed ink-soft">
-              <p><strong class="ink-main font-medium">Fins de semana:</strong> montado na área comum pertinho da piscina e do mini mercado, das <strong class="ink-main">8h às 10h</strong>, com pães, bolos e ingredientes locais.</p>
-              <p><strong class="ink-main font-medium">Durante a semana:</strong> você pode optar por receber uma cesta fresquinha entregue direto na sua cabana!</p>
+            <div class="paper-inset rounded-xl p-4 space-y-2.5 text-[15px] leading-relaxed ink-soft">
+              <p><strong class="ink-main font-semibold">Fins de semana:</strong> montado na área comum pertinho da piscina e do mini mercado, das <strong class="ink-main">8h às 10h</strong>, com pães, bolos e ingredientes locais.</p>
+              <p><strong class="ink-main font-semibold">Durante a semana:</strong> você pode optar por receber uma cesta fresquinha entregue direto na sua cabana!</p>
             </div>
           </div>
 
           <!-- Essenciais da Estadia -->
-          <div class="grid grid-cols-2 gap-3 text-xs">
-            <div class="paper-card rounded-xl p-4 space-y-1">
-              <span class="terracotta font-semibold uppercase tracking-wider">Enxoval</span>
-              <p class="ink-main font-medium">Cama &amp; banho inclusos</p>
-              <p class="ink-soft leading-relaxed">Roupas de cama e toalhas fresquinhas já prontas na cabana.</p>
+          <div class="grid grid-cols-2 gap-3 text-sm">
+            <div class="paper-card rounded-xl p-4 space-y-1.5">
+              <span class="terracotta text-[13px] font-semibold uppercase tracking-wider">Enxoval</span>
+              <p class="ink-main font-semibold">Cama &amp; banho inclusos</p>
+              <p class="ink-soft text-[14px] leading-relaxed">Roupas de cama e toalhas fresquinhas já prontas na cabana.</p>
             </div>
-            <div class="paper-card rounded-xl p-4 space-y-1">
-              <span class="terracotta font-semibold uppercase tracking-wider">Cozinha</span>
-              <p class="ink-main font-medium">Equipada p/ cozinhar</p>
-              <p class="ink-soft leading-relaxed">Utensílios prontos pra preparar refeições no seu ritmo.</p>
+            <div class="paper-card rounded-xl p-4 space-y-1.5">
+              <span class="terracotta text-[13px] font-semibold uppercase tracking-wider">Cozinha</span>
+              <p class="ink-main font-semibold">Equipada p/ cozinhar</p>
+              <p class="ink-soft text-[14px] leading-relaxed">Utensílios prontos pra preparar refeições no seu ritmo.</p>
             </div>
           </div>
         </section>
@@ -245,7 +245,7 @@
             <div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-[#d9d0c1]">
               <img id="quinta-coffee-img" src="" alt="Café da manhã artesanal na Quinta do Vale" class="w-full h-full object-cover" />
             </div>
-            <figcaption class="font-serif-ed italic text-sm ink-soft">
+            <figcaption class="font-serif-ed italic text-[17px] ink-soft">
               Pães, bolos e café fresquinho antes de descer pro lago ou pra cachoeira.
             </figcaption>
           </figure>
@@ -253,22 +253,22 @@
           <!-- Card de Upsell: Surpresa Romântica -->
           <div class="paper-card rounded-xl p-5 space-y-3 border-l-4 border-l-[#9c4a2d]">
             <div class="flex items-baseline justify-between gap-2">
-              <span class="text-xs uppercase tracking-[0.14em] terracotta font-semibold">Experiência Extra</span>
-              <span class="text-xs ink-faint">Sob encomenda</span>
+              <span class="text-[13px] uppercase tracking-[0.12em] terracotta font-semibold">Experiência Extra</span>
+              <span class="text-[13px] ink-faint">Sob encomenda</span>
             </div>
-            <h3 class="font-serif-ed text-2xl ink-main leading-tight">Quer preparar uma Surpresa Romântica?</h3>
-            <p class="text-[13px] leading-relaxed ink-soft">
+            <h3 class="font-serif-ed text-[28px] ink-main leading-tight">Quer preparar uma Surpresa Romântica?</h3>
+            <p class="text-[15px] leading-relaxed ink-soft">
               Montamos decoração temática na cabana com champanhe, bombons e detalhes especiais para pedidos, aniversários ou momentos a dois.
             </p>
             <a id="btn-romantic-wa" href="#" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-xs font-semibold terracotta hover:underline underline-offset-4">
+              class="inline-flex items-center gap-1.5 text-sm font-semibold terracotta hover:underline underline-offset-4 pt-0.5">
               Combinar surpresa no WhatsApp da Quinta ↗
             </a>
           </div>
 
           <div class="space-y-1">
-            <p class="text-xs uppercase tracking-[0.16em] terracotta font-semibold">Tudo dentro da propriedade</p>
-            <h2 class="font-serif-ed text-2xl ink-main">O que aproveitar sem tirar o carro</h2>
+            <p class="text-[13px] uppercase tracking-[0.14em] terracotta font-semibold">Tudo dentro da propriedade</p>
+            <h2 class="font-serif-ed text-[28px] leading-tight ink-main">O que aproveitar sem tirar o carro</h2>
           </div>
 
           <div id="quinta-stories" class="divide-y divide-[#e4dbcc] border-t border-b hairline"></div>
@@ -278,13 +278,13 @@
         <!-- ABA 3: ONDE IR EM ITATIBA (SUBSTITUI O LINKTREE ANTIGO!) -->
         <!-- =============================================================== -->
         <section id="tab-itatiba" class="tab-panel hidden space-y-5 fade-soft">
-          <div class="space-y-1">
-            <p class="text-xs uppercase tracking-[0.16em] terracotta font-semibold">Guia da Região · Itatiba</p>
-            <h2 class="font-serif-ed text-2xl ink-main">Onde comer &amp; passear por perto</h2>
-            <p class="text-xs ink-soft">Como não temos restaurante interno, reunimos nossos favoritos em Itatiba — vários com delivery até a Quinta.</p>
+          <div class="space-y-1.5">
+            <p class="text-[13px] uppercase tracking-[0.14em] terracotta font-semibold">Guia da Região · Itatiba</p>
+            <h2 class="font-serif-ed text-[28px] leading-tight ink-main">Onde comer &amp; passear por perto</h2>
+            <p class="text-[15px] ink-soft leading-relaxed">Como não temos restaurante interno, reunimos nossos favoritos em Itatiba — vários com delivery até a Quinta.</p>
           </div>
 
-          <div class="flex flex-wrap gap-x-4 gap-y-2 text-xs border-b hairline pb-3" id="local-filters">
+          <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm border-b hairline pb-3" id="local-filters">
             <button data-cat="todos" class="local-filter-btn cursor-pointer transition">Todos</button>
             <button data-cat="japones" class="local-filter-btn cursor-pointer transition">Japonês</button>
             <button data-cat="comer" class="local-filter-btn cursor-pointer transition">Massas &amp; Café</button>
@@ -303,64 +303,64 @@
           </div>
 
           <div class="space-y-2">
-            <p class="text-xs uppercase tracking-[0.16em] terracotta font-semibold">Volte para testar outra cabana</p>
-            <h2 class="font-serif-ed text-3xl leading-[1.08] ink-main">
+            <p class="text-[13px] uppercase tracking-[0.14em] terracotta font-semibold">Volte para testar outra cabana</p>
+            <h2 class="font-serif-ed text-[34px] leading-[1.08] ink-main">
               Cada cabana na Quinta é uma viagem diferente.
             </h2>
-            <p class="text-[13px] leading-relaxed ink-soft">
+            <p class="text-[15px] leading-relaxed ink-soft">
               Quem fica em uma quase sempre volta para conhecer outra! Escolha abaixo qual acomodação você quer experimentar na próxima e feche direto com a gente (sem taxas de plataformas).
             </p>
           </div>
 
           <!-- Seletor Interativo das 11 Acomodações Reais -->
           <div class="paper-card rounded-xl p-5 space-y-5">
-            <div class="space-y-2">
-              <span class="block text-xs ink-faint uppercase tracking-wider">1. Escolha a próxima acomodação</span>
-              <div id="cabins-grid" class="grid grid-cols-2 gap-2 text-xs"></div>
+            <div class="space-y-2.5">
+              <span class="block text-[13px] ink-faint uppercase tracking-wider font-medium">1. Escolha a próxima acomodação</span>
+              <div id="cabins-grid" class="grid grid-cols-2 gap-2.5 text-sm"></div>
             </div>
 
             <!-- Steppers de Noites -->
-            <div class="flex items-center justify-between paper-inset rounded-lg p-3 text-xs">
+            <div class="flex items-center justify-between paper-inset rounded-lg p-3.5 text-sm">
               <div>
-                <span class="block ink-faint">Quantas diárias?</span>
-                <strong id="step-nights-val" class="text-sm ink-main font-mono">2 noites</strong>
+                <span class="block ink-faint text-[13px]">Quantas diárias?</span>
+                <strong id="step-nights-val" class="text-base ink-main font-mono">2 noites</strong>
               </div>
-              <div class="flex items-center gap-1.5">
-                <button id="nights-minus" type="button" class="w-8 h-8 rounded paper-card ink-main font-bold cursor-pointer">−</button>
-                <button id="nights-plus" type="button" class="w-8 h-8 rounded paper-card ink-main font-bold cursor-pointer">+</button>
+              <div class="flex items-center gap-2">
+                <button id="nights-minus" type="button" class="w-9 h-9 rounded paper-card ink-main font-bold text-base cursor-pointer">−</button>
+                <button id="nights-plus" type="button" class="w-9 h-9 rounded paper-card ink-main font-bold text-base cursor-pointer">+</button>
               </div>
             </div>
 
             <!-- Recibo Comparativo -->
-            <div class="pt-1 space-y-2.5 text-xs">
+            <div class="pt-1 space-y-3 text-sm">
               <div class="flex items-baseline gap-2 ink-soft">
                 <span class="shrink-0">Acomodação escolhida</span>
                 <span class="flex-1 dotted-leader"></span>
                 <span id="calc-cabin-name" class="font-semibold ink-main">Casa Flutuante</span>
               </div>
               <div class="flex items-baseline gap-2 ink-soft">
-                <span class="shrink-0">Estimativa c/ taxas de app (~15%)</span>
+                <span class="shrink-0">Estimativa c/ taxas (~15%)</span>
                 <span class="flex-1 dotted-leader"></span>
                 <span id="calc-ota-price" class="font-mono line-through">R$ 1.642</span>
               </div>
               <div class="flex items-baseline gap-2 ink-main">
                 <span class="shrink-0 font-semibold">Direto na Quinta do Vale</span>
                 <span class="flex-1 dotted-leader"></span>
-                <strong id="calc-direct-price" class="font-serif-ed text-2xl font-normal">R$ 1.428</strong>
+                <strong id="calc-direct-price" class="font-serif-ed text-[30px] leading-none font-semibold">R$ 1.428</strong>
               </div>
-              <div class="pt-1 flex items-center justify-between olive font-semibold">
-                <span>Economia estimada reservando direto</span>
+              <div class="pt-1 flex items-center justify-between olive font-semibold text-sm">
+                <span>Economia estimada direto</span>
                 <span id="calc-savings" class="font-mono">R$ 214</span>
               </div>
             </div>
 
-            <div class="space-y-2">
+            <div class="space-y-2.5">
               <button id="btn-direct-whatsapp" type="button"
-                class="w-full py-3.5 px-4 rounded-lg bg-terracotta text-xs font-semibold tracking-wide hover:opacity-90 transition cursor-pointer">
+                class="w-full py-3.5 px-4 rounded-lg bg-terracotta text-sm font-semibold tracking-wide hover:opacity-90 transition cursor-pointer">
                 Consultar datas no WhatsApp da Quinta
               </button>
               <a href="https://www.quintadovale.net.br/" target="_blank" rel="noopener noreferrer"
-                class="block w-full py-2.5 px-4 rounded-lg paper-inset text-center text-xs font-medium ink-main hover:border-[#9c4a2d] transition">
+                class="block w-full py-3 px-4 rounded-lg paper-inset text-center text-sm font-medium ink-main hover:border-[#9c4a2d] transition">
                 Ver disponibilidade no site oficial ↗
               </a>
             </div>
@@ -372,48 +372,48 @@
         <!-- =============================================================== -->
         <section id="tab-pets" class="tab-panel hidden space-y-6 fade-soft">
           <div class="space-y-1">
-            <p class="text-xs uppercase tracking-[0.16em] terracotta font-semibold">Convivência na natureza</p>
-            <h2 class="font-serif-ed text-2xl ink-main">Combinados &amp; Guia Pet Friendly</h2>
+            <p class="text-[13px] uppercase tracking-[0.14em] terracotta font-semibold">Convivência na natureza</p>
+            <h2 class="font-serif-ed text-[28px] leading-tight ink-main">Combinados &amp; Guia Pet Friendly</h2>
           </div>
 
-          <div class="space-y-4 text-[13px] leading-relaxed ink-soft">
+          <div class="space-y-4 text-[15px] leading-relaxed ink-soft">
             <div class="pb-4 border-b hairline">
-              <h3 class="font-serif-ed text-lg ink-main">Pets são muito bem-vindos</h3>
-              <p class="mt-1">Recebemos cães e gatos dóceis e socializados, habituados a conviver com pessoas e com nossos 5 doguinhos residentes (Trufa, Paçoca, Ana, Pedro e Teka). Por segurança de todos, algumas raças mais territorialistas têm restrição.</p>
+              <h3 class="font-serif-ed text-2xl ink-main">Pets são muito bem-vindos</h3>
+              <p class="mt-1.5">Recebemos cães e gatos dóceis e socializados, habituados a conviver com pessoas e com nossos 5 doguinhos residentes (Trufa, Paçoca, Ana, Pedro e Teka). Por segurança de todos, algumas raças mais territorialistas têm restrição.</p>
             </div>
             <div class="pb-4 border-b hairline">
-              <h3 class="font-serif-ed text-lg ink-main">Pets na piscina</h3>
-              <p class="mt-1">Seu pet pode sim se refrescar na piscina! Só pedimos pra dar uma duchinha rápida com a mangueira antes de entrar, mantendo a água limpinha pra todo mundo.</p>
+              <h3 class="font-serif-ed text-2xl ink-main">Pets na piscina</h3>
+              <p class="mt-1.5">Seu pet pode sim se refrescar na piscina! Só pedimos pra dar uma duchinha rápida com a mangueira antes de entrar, mantendo a água limpinha pra todo mundo.</p>
             </div>
             <div class="pb-4 border-b hairline">
-              <h3 class="font-serif-ed text-lg ink-main">Lago, caiaque &amp; cachoeira</h3>
-              <p class="mt-1">Os caiaques e pranchas de stand-up ficam disponíveis na margem do lago. Pedimos cuidado extra com crianças perto da água e da cascata.</p>
+              <h3 class="font-serif-ed text-2xl ink-main">Lago, caiaque &amp; cachoeira</h3>
+              <p class="mt-1.5">Os caiaques e pranchas de stand-up ficam disponíveis na margem do lago. Pedimos cuidado extra com crianças perto da água e da cascata.</p>
             </div>
             <div>
-              <h3 class="font-serif-ed text-lg ink-main">Paz do vale</h3>
-              <p class="mt-1">As pessoas vêm à Quinta pra ouvir passarinho, água correndo e descansar — pedimos som sempre em volume suave para respeitar as cabanas vizinhas.</p>
+              <h3 class="font-serif-ed text-2xl ink-main">Paz do vale</h3>
+              <p class="mt-1.5">As pessoas vêm à Quinta pra ouvir passarinho, água correndo e descansar — pedimos som sempre em volume suave para respeitar as cabanas vizinhas.</p>
             </div>
           </div>
 
           <!-- Contatos -->
-          <div class="paper-card rounded-xl p-5 space-y-3">
-            <h3 class="font-serif-ed text-xl ink-main">Contatos úteis</h3>
-            <div class="grid grid-cols-2 gap-2.5 text-xs">
-              <a id="sos-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="p-3 rounded-lg bg-espresso hover:opacity-90 transition">
-                <span class="block opacity-70">WhatsApp Quinta</span>
-                <strong class="text-sm font-mono block">(11) 94364-5866</strong>
+          <div class="paper-card rounded-xl p-5 space-y-3.5">
+            <h3 class="font-serif-ed text-2xl ink-main">Contatos úteis</h3>
+            <div class="grid grid-cols-2 gap-2.5 text-sm">
+              <a id="sos-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-lg bg-espresso hover:opacity-90 transition">
+                <span class="block text-[13px] opacity-75">WhatsApp Quinta</span>
+                <strong class="text-[14px] font-mono block mt-0.5">(11) 94364-5866</strong>
               </a>
-              <a href="tel:192" class="p-3 rounded-lg paper-inset">
-                <span class="block ink-faint">SAMU</span>
-                <strong class="text-sm font-mono ink-main">192</strong>
+              <a href="tel:192" class="p-3.5 rounded-lg paper-inset">
+                <span class="block text-[13px] ink-faint">SAMU</span>
+                <strong class="text-base font-mono ink-main block mt-0.5">192</strong>
               </a>
-              <a href="tel:190" class="p-3 rounded-lg paper-inset">
-                <span class="block ink-faint">Polícia Militar</span>
-                <strong class="text-sm font-mono ink-main">190</strong>
+              <a href="tel:190" class="p-3.5 rounded-lg paper-inset">
+                <span class="block text-[13px] ink-faint">Polícia Militar</span>
+                <strong class="text-base font-mono ink-main block mt-0.5">190</strong>
               </a>
-              <a href="tel:193" class="p-3 rounded-lg paper-inset">
-                <span class="block ink-faint">Bombeiros</span>
-                <strong class="text-sm font-mono ink-main">193</strong>
+              <a href="tel:193" class="p-3.5 rounded-lg paper-inset">
+                <span class="block text-[13px] ink-faint">Bombeiros</span>
+                <strong class="text-base font-mono ink-main block mt-0.5">193</strong>
               </a>
             </div>
           </div>
@@ -422,11 +422,11 @@
       </div>
 
       <!-- Rodapé Discreto -->
-      <footer class="px-6 pt-10 text-center space-y-1.5">
-        <p class="font-serif-ed italic text-sm ink-soft">
+      <footer class="px-6 pt-10 text-center space-y-2">
+        <p class="font-serif-ed italic text-[17px] ink-soft">
           Quinta do Vale Itatiba · Bairro da Posse, Itatiba – SP
         </p>
-        <p class="text-xs ink-faint">
+        <p class="text-[13px] ink-faint leading-relaxed">
           Prévia personalizada preparada para a Quinta do Vale — fotos reais de cada cabana e senhas oficiais entram na versão final.
         </p>
       </footer>
@@ -436,16 +436,16 @@
 
   <!-- Barra Flutuante Inferior -->
   <div class="fixed bottom-3 inset-x-0 z-30 px-3 pointer-events-none">
-    <div class="max-w-[470px] mx-auto pointer-events-auto rounded-xl bg-[#231e1a]/95 text-[#f7f2e8] backdrop-blur px-4 py-2.5 shadow-xl flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-8 h-8 rounded-full bg-[#9c4a2d] text-[#fcfaf5] font-serif-ed text-sm flex items-center justify-center shrink-0">QV</div>
+    <div class="max-w-[480px] mx-auto pointer-events-auto rounded-xl bg-[#231e1a]/95 text-[#f7f2e8] backdrop-blur px-4 py-3 shadow-xl flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-full bg-[#9c4a2d] text-[#fcfaf5] font-serif-ed text-base flex items-center justify-center shrink-0">QV</div>
         <div class="min-w-0">
-          <p class="text-xs font-medium truncate">Precisa de algo na cabana?</p>
-          <p class="text-xs text-[#cbbda8] truncate">Fale com a Glaucia e equipe</p>
+          <p class="text-sm font-medium truncate">Precisa de algo na cabana?</p>
+          <p class="text-[13px] text-[#cbbda8] truncate">Fale com a Glaucia e equipe</p>
         </div>
       </div>
       <a id="footer-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer"
-        class="shrink-0 px-3.5 py-2 rounded-lg bg-terracotta text-xs font-semibold hover:opacity-90 transition">
+        class="shrink-0 px-4 py-2.5 rounded-lg bg-terracotta text-sm font-semibold hover:opacity-90 transition">
         WhatsApp
       </a>
     </div>
@@ -454,18 +454,18 @@
   <!-- MODAL: PLAQUINHA QR A5 DA QUINTA DO VALE -->
   <div id="qr-plaque-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="w-full max-w-md rounded-2xl bg-[#fcfaf5] border border-[#ded4c3] overflow-hidden shadow-2xl fade-soft">
-      <div class="px-5 py-3 border-b border-[#e4dbcc] flex items-center justify-between">
-        <h3 class="text-xs font-semibold uppercase tracking-wider ink-soft">Plaquinha para cada Cabana (15×21 cm)</h3>
-        <button id="btn-close-plaque" type="button" class="text-xs ink-soft hover:text-[#211c18] px-2 py-1 cursor-pointer">Fechar ✕</button>
+      <div class="px-5 py-3.5 border-b border-[#e4dbcc] flex items-center justify-between">
+        <h3 class="text-[13px] font-semibold uppercase tracking-wider ink-soft">Plaquinha para cada Cabana (15×21 cm)</h3>
+        <button id="btn-close-plaque" type="button" class="text-sm ink-soft hover:text-[#211c18] px-2 py-1 cursor-pointer">Fechar ✕</button>
       </div>
 
       <div id="print-card-area" class="p-6 bg-[#faf6ee] text-[#211c18]">
         <div class="border border-[#c7b398] p-2">
           <div class="border border-[#211c18]/20 px-5 py-6 text-center space-y-5">
-            <div class="space-y-1">
-              <p class="text-xs uppercase tracking-[0.26em] text-[#9c4a2d] font-semibold">Bem-vindo à</p>
-              <h4 class="font-serif-ed text-3xl text-[#211c18] font-normal">Quinta do Vale</h4>
-              <p class="font-serif-ed italic text-sm text-[#675d52]">
+            <div class="space-y-1.5">
+              <p class="text-[13px] uppercase tracking-[0.22em] text-[#9c4a2d] font-semibold">Bem-vindo à</p>
+              <h4 class="font-serif-ed text-[34px] leading-tight text-[#211c18] font-medium">Quinta do Vale</h4>
+              <p class="font-serif-ed italic text-[17px] text-[#554c42]">
                 Escaneie com a câmera — guia da Quinta, dicas de Itatiba e Wi-Fi.
               </p>
             </div>
@@ -474,30 +474,30 @@
               <div class="flex flex-col items-center gap-2 p-3 bg-white border border-[#e5dccb]">
                 <canvas id="canvas-plaque-guide" width="132" height="132" class="block"></canvas>
                 <div>
-                  <p class="text-xs font-semibold text-[#211c18]">Caderno Digital</p>
-                  <p class="text-xs text-[#675d52]">Lazer, Dicas &amp; Cabanas</p>
+                  <p class="text-sm font-semibold text-[#211c18]">Caderno Digital</p>
+                  <p class="text-[13px] text-[#554c42]">Lazer, Dicas &amp; Cabanas</p>
                 </div>
               </div>
               <div class="flex flex-col items-center gap-2 p-3 bg-white border border-[#e5dccb]">
                 <canvas id="canvas-plaque-wifi" width="132" height="132" class="block"></canvas>
                 <div>
-                  <p class="text-xs font-semibold text-[#211c18]">Wi-Fi Rápido</p>
-                  <p class="text-xs font-mono text-[#675d52]">quintadovale2027</p>
+                  <p class="text-sm font-semibold text-[#211c18]">Wi-Fi Rápido</p>
+                  <p class="text-[13px] font-mono text-[#554c42]">quintadovale2027</p>
                 </div>
               </div>
             </div>
 
-            <p class="text-xs text-[#675d52] pt-2 border-t border-[#e5dccb]">
+            <p class="text-sm text-[#554c42] pt-2 border-t border-[#e5dccb]">
               Rede: <strong class="font-mono text-[#211c18]">QuintaDoVale_Hospedes</strong>
             </p>
           </div>
         </div>
       </div>
 
-      <div class="px-5 py-3 border-t border-[#e4dbcc] bg-[#fcfaf5] flex items-center justify-between gap-2">
-        <span class="text-xs ink-soft">Pode personalizar 1 plaquinha p/ cada cabana.</span>
+      <div class="px-5 py-3.5 border-t border-[#e4dbcc] bg-[#fcfaf5] flex items-center justify-between gap-2">
+        <span class="text-[13px] ink-soft">Pode personalizar 1 plaquinha p/ cada cabana.</span>
         <button id="btn-print-plaque" type="button"
-          class="px-4 py-2 rounded-lg bg-espresso text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+          class="px-4 py-2 rounded-lg bg-espresso text-sm font-semibold hover:opacity-90 transition cursor-pointer shrink-0">
           Imprimir / PDF
         </button>
       </div>
@@ -505,7 +505,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-[#231e1a] text-[#f7f2e8] text-xs font-medium shadow-lg fade-soft"></div>
+  <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-[#231e1a] text-[#f7f2e8] text-sm font-medium shadow-lg fade-soft"></div>
 
   <script>
     const GUIDE_URL = "https://viniciusalvesofficial.github.io/guia-refugio-araucarias/quinta-do-vale/";
@@ -801,8 +801,8 @@
       $("tab-" + tab).classList.remove("hidden");
       document.querySelectorAll(".tab-btn").forEach(btn => {
         const on = btn.dataset.tab === tab;
-        btn.className = "tab-btn shrink-0 py-3.5 text-xs tracking-wide transition cursor-pointer border-b-2 " + (
-          on ? "border-[#9c4a2d] text-[#211c18] font-semibold" : "border-transparent text-[#7d7266] hover:text-[#211c18] font-medium"
+        btn.className = "tab-btn shrink-0 py-3.5 text-sm tracking-wide transition cursor-pointer border-b-2 " + (
+          on ? "border-[#9c4a2d] text-[#211c18] font-semibold" : "border-transparent text-[#675d52] hover:text-[#211c18] font-medium"
         );
       });
     }
@@ -817,15 +817,15 @@
         d.innerHTML =
           '<summary class="list-none flex items-baseline justify-between gap-3 cursor-pointer select-none">' +
             '<div class="flex items-baseline gap-3 min-w-0">' +
-              '<span class="font-mono text-xs terracotta shrink-0">' + item.num + '</span>' +
+              '<span class="font-mono text-sm terracotta shrink-0">' + item.num + '</span>' +
               '<div class="min-w-0">' +
-                '<span class="block text-xs uppercase tracking-wider ink-faint">' + item.tag + '</span>' +
-                '<span class="block font-serif-ed text-xl ink-main leading-snug">' + item.title + '</span>' +
+                '<span class="block text-[13px] uppercase tracking-wider ink-faint font-medium">' + item.tag + '</span>' +
+                '<span class="block font-serif-ed text-2xl ink-main leading-snug">' + item.title + '</span>' +
               '</div>' +
             '</div>' +
-            '<span class="text-xs ink-faint transition-transform group-open:rotate-45 shrink-0">+</span>' +
+            '<span class="text-base ink-faint transition-transform group-open:rotate-45 shrink-0">+</span>' +
           '</summary>' +
-          '<p class="pl-7 pt-2.5 text-[13px] leading-[1.68] ink-soft">' + item.body + '</p>';
+          '<p class="pl-8 pt-2.5 text-[15px] leading-[1.68] ink-soft">' + item.body + '</p>';
         wrap.appendChild(d);
       });
     }
@@ -834,7 +834,7 @@
       document.querySelectorAll(".local-filter-btn").forEach(btn => {
         const on = btn.dataset.cat === localFilter;
         btn.className = "local-filter-btn cursor-pointer transition " + (
-          on ? "text-[#9c4a2d] font-semibold underline underline-offset-4" : "text-[#7d7266] hover:text-[#211c18]"
+          on ? "text-[#9c4a2d] font-semibold underline underline-offset-4" : "text-[#675d52] hover:text-[#211c18]"
         );
       });
       const list = $("local-list");
@@ -846,15 +846,15 @@
         art.innerHTML =
           '<div class="flex items-baseline justify-between gap-3">' +
             '<div class="flex items-baseline gap-2.5 min-w-0">' +
-              '<span class="font-mono text-xs terracotta shrink-0">' + p.num + '</span>' +
+              '<span class="font-mono text-sm terracotta shrink-0">' + p.num + '</span>' +
               '<div class="min-w-0">' +
-                '<h3 class="font-serif-ed text-xl ink-main leading-tight">' + p.name + '</h3>' +
-                '<span class="text-xs ink-faint">' + p.meta + '</span>' +
+                '<h3 class="font-serif-ed text-2xl ink-main leading-tight">' + p.name + '</h3>' +
+                '<span class="text-[13px] ink-faint">' + p.meta + '</span>' +
               '</div>' +
             '</div>' +
-            '<a href="' + p.maps + '" target="_blank" rel="noopener noreferrer" class="shrink-0 text-xs font-medium terracotta hover:underline underline-offset-4">Mapa ↗</a>' +
+            '<a href="' + p.maps + '" target="_blank" rel="noopener noreferrer" class="shrink-0 text-sm font-medium terracotta hover:underline underline-offset-4">Mapa ↗</a>' +
           '</div>' +
-          '<p class="pl-6 text-[13px] leading-relaxed ink-soft">“' + p.tip + '”</p>';
+          '<p class="pl-7 text-[15px] leading-relaxed ink-soft">“' + p.tip + '”</p>';
         list.appendChild(art);
       });
     }
@@ -866,12 +866,12 @@
         const on = idx === selectedCabinIdx;
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "text-left p-2.5 rounded-lg border transition cursor-pointer " + (
+        btn.className = "text-left p-3 rounded-lg border transition cursor-pointer " + (
           on ? "bg-[#231e1a] text-[#f7f2e8] border-[#231e1a]" : "bg-[#f3ece0] text-[#211c18] border-[#dfd4c2] hover:border-[#9c4a2d]"
         );
         btn.innerHTML =
-          '<strong class="block font-medium truncate">' + cab.name + '</strong>' +
-          '<span class="text-xs ' + (on ? 'text-[#cbbda8]' : 'ink-faint') + '">' + fmtBRL(cab.rate) + '/noite · ' + cab.cap + '</span>';
+          '<strong class="block text-sm font-semibold truncate">' + cab.name + '</strong>' +
+          '<span class="text-[13px] ' + (on ? 'text-[#d6c9b5]' : 'ink-soft') + '">' + fmtBRL(cab.rate) + '/noite · ' + cab.cap + '</span>';
         btn.onclick = () => { selectedCabinIdx = idx; renderCabins(); updateCalc(); };
         grid.appendChild(btn);
       });
